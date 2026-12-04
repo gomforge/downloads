@@ -48,6 +48,13 @@ More: https://gomforge.com/games/pocket-forge
 |---|---|---|---|---|
 | **0.12.0** (latest) | [.zip](https://github.com/gomforge/downloads/raw/main/Games/pocket-forge/0.12.0/pocket-forge-0.12.0-macos.zip) | [.zip](https://github.com/gomforge/downloads/raw/main/Games/pocket-forge/0.12.0/pocket-forge-0.12.0-windows.zip) | [.tar.gz](https://github.com/gomforge/downloads/raw/main/Games/pocket-forge/0.12.0/pocket-forge-0.12.0-linux.tar.gz) | linuxarm64: [.tar.gz](https://github.com/gomforge/downloads/raw/main/Games/pocket-forge/0.12.0/pocket-forge-0.12.0-linuxarm64.tar.gz) |
 
+**How to run**
+
+- **macOS:** Apple Silicon & Intel, one file. Unzip and double-click `forge`: Terminal opens with the game. First time: right-click `forge` → **Open** → **Open** (not notarized yet).
+- **Windows:** Windows 10 / 11, 64-bit. Unzip and double-click `forge.exe`. If SmartScreen warns: **More info** → **Run anyway** (not signed yet).
+- **Linux:** x86_64. Extract and double-click `forge` (it opens your terminal app), or run `./forge` in a terminal.
+- **linuxarm64:** ARM64 (Raspberry Pi 4/5, ARM laptops). Extract and run `./forge` in a terminal.
+
 ---
 
 <p align="center"><sub>© GomForge · Free to download and play. Please don't re-upload these builds elsewhere.</sub></p>
